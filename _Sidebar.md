@@ -1,11 +1,11 @@
-# [Bienvenus](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/)
+# [Bienvenue](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/)
 ## [A propos](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/A-propos)
 
 ## [<u>I. INSTALLATION](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/Installation)
-#### [A. Initialiser le repertoir sur le server](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/A.Initialiser-Repertoir)
+#### [A. Initialiser le répertoire sur le server](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/A.Initialiser-Repertoir)
 #### [B. Initialiser la base de donnée](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/B.Initialiser-Bdd)
-#### [C. Premiere connexion](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/C.Premiere-Connexion)
-#### [C#. Configurer une Connexion à une base de donnée distante](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/C#.Connexion-Distante-Locale) ( Travail en local sur plusieurs postes )
+#### [C. Première connexion](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/C.Premiere-Connexion)
+#### [C#. Configurer une connexion à une base de donnée distante](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/C#.Connexion-Distante-Locale) ( Travail en local sur plusieurs postes )
 ---
 
 ## [<u>II. WORDPRESS](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/Wordpress)
@@ -20,7 +20,7 @@
 #### [<u>D. L'approche architecturale](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/D.Architecture)
 ###### [1. Adapter le zoning dans Wordpress](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/D.Architecture#)
 ###### [2. Le **wireframe**](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/D.Architecture#)
-###### [3. Le bon contenus au bon endroit](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/D.Architecture#)
+###### [3. Le bon contenu au bon endroit](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/D.Architecture#)
 ---
 
 ## [<u>III. WORDPRESS DEVELOPPEUR](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/Wordpress-Dev)
