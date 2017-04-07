@@ -1,7 +1,7 @@
 # [Bienvenue](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/)
 ## [A propos](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/A-propos)
 
-## [<u>I. INSTALLATION](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/Installation)
+## [<u>I. Installation](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/Installation)
 #### [A. Initialiser le répertoire sur le server](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/A.Initialiser-Repertoir)
 #### [B. Initialiser la base de donnée](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/B.Initialiser-Bdd)
 #### [C. Première connexion](/Ma6Tvacoder-Docs/WordpressDevelopperKit/wiki/C.Premiere-Connexion)
