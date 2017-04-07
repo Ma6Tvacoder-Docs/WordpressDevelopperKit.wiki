@@ -1,6 +1,6 @@
 ## A propos
 
-Ce kit est le fruit du travail du pole de production de l'association Le PoleS.
+Ce kit est le fruit du travail du pole de production de l'association LePoleS.
 Il à pour but de formaliser une procédure viable permettant à chacun de déployer un site wordpress custom le plus simplement possible.
 
 
